@@ -55,7 +55,7 @@
     },
     "nodejs-slim_22@latest": {
       "last_modified": "2026-05-20T06:38:13Z",
-      "plugin_version": "0.0.2",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/d99b013d5d1931ad77fe3912ed218170dec5d9a4#nodejs-slim_22",
       "source": "devbox-search",
       "version": "22.22.3",
@@ -166,60 +166,50 @@
         }
       }
     },
-    "python312@3.12": {
-      "last_modified": "2026-04-23T13:07:47Z",
-      "plugin_version": "0.0.4",
-      "resolved": "github:NixOS/nixpkgs/01fbdeef22b76df85ea168fbfe1bfd9e63681b30#python312",
+    "python312@3.12.16": {
+      "last_modified": "2026-12-15T06:00:05Z",
+      "plugin_version": "0.0.5",
+      "resolved": "github:NixOS/nixpkgs/082643466abda56ec087bdb1279e1e1777d9c5ca#python312",
       "source": "devbox-search",
-      "version": "3.12.13",
+      "version": "3.12.16",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/fn6fnl5cg8qnsn1xn3lwaahk48vyw9l7-python3-3.12.13",
+              "path": "/nix/store/iq5n7f3f8k76y758bvkacmnwd7dh46nk-python3-3.12.16",
               "default": true
             }
           ],
-          "store_path": "/nix/store/fn6fnl5cg8qnsn1xn3lwaahk48vyw9l7-python3-3.12.13"
+          "store_path": "/nix/store/iq5n7f3f8k76y758bvkacmnwd7dh46nk-python3-3.12.16"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/jczbi6lb8vws7zc251v47bpijh805lyg-python3-3.12.13",
+              "path": "/nix/store/bfv97nkivgrkbjl5zxig3ikzj36sj3k1-python3-3.12.16",
               "default": true
             },
             {
               "name": "debug",
-              "path": "/nix/store/2x5zchy1i0bprgxdvn5crjjmc4dw83p1-python3-3.12.13-debug"
+              "path": "/nix/store/4zrq0zxn8j0f5xzip81bpi1fw19248ci-python3-3.12.16-debug"
             }
           ],
-          "store_path": "/nix/store/jczbi6lb8vws7zc251v47bpijh805lyg-python3-3.12.13"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/074rsjnaz8sf3xdf09a16zcw1qf8cj81-python3-3.12.13",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/074rsjnaz8sf3xdf09a16zcw1qf8cj81-python3-3.12.13"
+          "store_path": "/nix/store/bfv97nkivgrkbjl5zxig3ikzj36sj3k1-python3-3.12.16"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/h3q2g9wq4x3q84164qsfm3lz5djj0bf3-python3-3.12.13",
+              "path": "/nix/store/6j4fwnfn6bnhg870srjlzpji09scqsfk-python3-3.12.16",
               "default": true
             },
             {
               "name": "debug",
-              "path": "/nix/store/8hjni6450l0l4m5cvlxjb6wn7r0ynffl-python3-3.12.13-debug"
+              "path": "/nix/store/aai50qbq0bd907sc65avzqkps4cy6scf-python3-3.12.16-debug"
             }
           ],
-          "store_path": "/nix/store/h3q2g9wq4x3q84164qsfm3lz5djj0bf3-python3-3.12.13"
+          "store_path": "/nix/store/6j4fwnfn6bnhg870srjlzpji09scqsfk-python3-3.12.16"
         }
       }
     },
